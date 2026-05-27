@@ -1,0 +1,9 @@
+skill_id,skill_name,difficulty_score,avg_score,pass_rate,common_failure_point
+K1,Python,3.57,86,0.8,Conceptual Clarity
+K2,SQL,2.66,67,0.75,Logic
+K3,Data Visualization,3.64,79,0.89,Syntax
+K4,Statistics,2.03,65,0.76,Debugging
+K5,Machine Learning,4.03,70,0.67,Logic
+K6,Communication,3.54,75,0.81,Debugging
+K7,Project Management,4.62,66,0.78,Logic
+K8,Critical Thinking,2.43,86,0.77,Time Management

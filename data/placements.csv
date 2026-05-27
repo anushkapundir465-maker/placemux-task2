@@ -1,0 +1,81 @@
+placement_id,student_id,college,company,offer_date,salary,placement_status
+P1,S1000,Summit Academy,Echo Analytics,2024-05-06,60160,Placed
+P2,S1001,Summit Academy,BrightWave,2024-08-27,81324,Placed
+P4,S1003,Greenfield University,FusionTech,2024-07-13,61856,Placed
+P6,S1005,Harbor Tech,BrightWave,2024-04-26,53285,Placed
+P10,S1009,Summit Academy,Apex Labs,2024-08-02,67114,Placed
+P12,S1011,Greenfield University,CyberCore,2024-08-11,56005,Placed
+P19,S1018,Summit Academy,Echo Analytics,2024-05-03,78792,Placed
+P21,S1020,Metro Polytechnic,Apex Labs,2024-07-20,52768,Placed
+P23,S1022,Metro Polytechnic,CyberCore,2024-06-01,54952,Placed
+P25,S1024,Northview Institute,Apex Labs,2024-06-05,61810,Placed
+P27,S1026,Greenfield University,FusionTech,2024-03-11,71417,Placed
+P30,S1029,Metro Polytechnic,FusionTech,2024-03-16,71214,Placed
+P31,S1030,Harbor Tech,FusionTech,2024-06-16,62478,Placed
+P32,S1031,Greenfield University,Apex Labs,2024-04-13,70047,Placed
+P36,S1035,Summit Academy,Delta Systems,2024-07-13,47963,Placed
+P37,S1036,Metro Polytechnic,BrightWave,2024-05-16,63367,Placed
+P41,S1040,Summit Academy,BrightWave,2024-05-03,72440,Placed
+P42,S1041,Metro Polytechnic,BrightWave,2024-07-11,70117,Placed
+P46,S1045,Lakeside College,Apex Labs,2024-07-05,52625,Placed
+P48,S1047,Lakeside College,Apex Labs,2024-05-16,75240,Placed
+P49,S1048,Greenfield University,FusionTech,2024-06-24,69498,Placed
+P50,S1049,Harbor Tech,FusionTech,2024-04-30,77903,Placed
+P54,S1053,Metro Polytechnic,Apex Labs,2024-09-14,69964,Placed
+P55,S1054,Greenfield University,BrightWave,2024-06-04,73105,Placed
+P60,S1059,Lakeside College,BrightWave,2024-06-25,61699,Placed
+P63,S1062,Greenfield University,Echo Analytics,2024-08-24,67782,Placed
+P64,S1063,Northview Institute,Echo Analytics,2024-04-30,59273,Placed
+P68,S1067,Summit Academy,CyberCore,2024-09-01,69007,Placed
+P70,S1069,Summit Academy,Apex Labs,2024-08-28,65395,Placed
+P71,S1070,Northview Institute,FusionTech,2024-08-28,56810,Placed
+P73,S1072,Lakeside College,Delta Systems,2024-03-24,58555,Placed
+P74,S1073,Greenfield University,Echo Analytics,2024-08-22,55946,Placed
+P79,S1078,Summit Academy,Apex Labs,2024-05-29,63592,Placed
+P82,S1081,Summit Academy,BrightWave,2024-06-25,65347,Placed
+P83,S1082,Summit Academy,BrightWave,2024-05-01,54448,Placed
+P84,S1083,Summit Academy,Delta Systems,2024-02-28,71690,Placed
+P86,S1085,Metro Polytechnic,FusionTech,2024-05-07,49807,Placed
+P88,S1087,Harbor Tech,Echo Analytics,2024-08-12,67164,Placed
+P90,S1089,Harbor Tech,Apex Labs,2024-06-04,63639,Placed
+P94,S1093,Metro Polytechnic,BrightWave,2024-06-16,72591,Placed
+P96,S1095,Lakeside College,FusionTech,2024-05-25,63776,Placed
+P99,S1098,Northview Institute,Apex Labs,2024-04-13,74051,Placed
+P102,S1101,Lakeside College,Apex Labs,2024-07-21,68060,Placed
+P105,S1104,Metro Polytechnic,Delta Systems,2024-07-31,56745,Placed
+P108,S1107,Summit Academy,Echo Analytics,2024-08-22,58910,Placed
+P109,S1108,Greenfield University,Delta Systems,2024-05-28,82952,Placed
+P111,S1110,Greenfield University,Delta Systems,2024-04-26,69767,Placed
+P119,S1118,Greenfield University,BrightWave,2024-07-17,52041,Placed
+P127,S1126,Summit Academy,FusionTech,2024-09-14,74115,Placed
+P129,S1128,Greenfield University,Delta Systems,2024-04-20,62310,Placed
+P130,S1129,Summit Academy,CyberCore,2024-06-23,66864,Placed
+P132,S1131,Metro Polytechnic,Apex Labs,2024-04-23,66674,Placed
+P137,S1136,Northview Institute,Echo Analytics,2024-05-18,65567,Placed
+P139,S1138,Metro Polytechnic,CyberCore,2024-06-10,76056,Placed
+P142,S1141,Summit Academy,Apex Labs,2024-05-10,74025,Placed
+P144,S1143,Summit Academy,Echo Analytics,2024-05-18,60010,Placed
+P148,S1147,Metro Polytechnic,FusionTech,2024-07-25,53559,Placed
+P149,S1148,Harbor Tech,CyberCore,2024-05-10,67076,Placed
+P157,S1156,Lakeside College,Apex Labs,2024-07-03,71925,Placed
+P158,S1157,Northview Institute,Echo Analytics,2024-08-12,68888,Placed
+P162,S1161,Lakeside College,Apex Labs,2024-07-31,54399,Placed
+P163,S1162,Summit Academy,BrightWave,2024-06-28,61177,Placed
+P167,S1166,Harbor Tech,Echo Analytics,2024-06-03,71911,Placed
+P169,S1168,Lakeside College,CyberCore,2024-04-10,69020,Placed
+P170,S1169,Lakeside College,BrightWave,2024-06-24,60461,Placed
+P172,S1171,Greenfield University,Echo Analytics,2024-03-09,65644,Placed
+P174,S1173,Lakeside College,Apex Labs,2024-06-06,74312,Placed
+P176,S1175,Metro Polytechnic,Delta Systems,2024-05-06,73105,Placed
+P184,S1183,Lakeside College,Apex Labs,2024-08-11,71859,Placed
+P188,S1187,Northview Institute,Apex Labs,2024-06-20,57781,Placed
+P194,S1193,Summit Academy,BrightWave,2024-07-06,67763,Placed
+P200,S1199,Lakeside College,CyberCore,2024-07-03,61605,Placed
+P207,S1206,Greenfield University,BrightWave,2024-03-26,68385,Placed
+P208,S1207,Metro Polytechnic,FusionTech,2024-08-11,55525,Placed
+P209,S1208,Greenfield University,Delta Systems,2024-02-23,52286,Placed
+P211,S1210,Northview Institute,Delta Systems,2024-07-30,67727,Placed
+P213,S1212,Summit Academy,Echo Analytics,2024-06-17,71030,Placed
+P214,S1213,Northview Institute,Delta Systems,2024-06-12,70084,Placed
+P215,S1214,Northview Institute,FusionTech,2024-07-31,68321,Placed
+P217,S1216,Northview Institute,Delta Systems,2024-05-01,61215,Placed

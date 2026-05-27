@@ -1,0 +1,7 @@
+college_id,college_name,city,total_students,avg_level,placement_rate
+C1,Northview Institute,Boston,47,39.7,0.23
+C2,Harbor Tech,San Diego,23,44.0,0.3
+C3,Greenfield University,Boston,40,39.4,0.38
+C4,Summit Academy,Denver,36,40.0,0.56
+C5,Lakeside College,Austin,39,43.1,0.33
+C6,Metro Polytechnic,Chicago,35,42.1,0.4
