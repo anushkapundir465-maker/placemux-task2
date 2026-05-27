@@ -234,7 +234,9 @@ def main():
     filtered_placements = placements[placements["student_id"].isin(filtered_students["student_id"])]
 
     kpi_students = filtered_students["student_id"].nunique()
-    dau = filtered_activity[filtered_activity["activity_date"] >= (end_date - timedelta(days=7))]["student_id"].nunique()
+    dau = filtered_activity[
+    filtered_activity["activity_date"].dt.date >= (end_date - timedelta(days=7))
+    ]["student_id"].nunique()
     avg_level = round(filtered_students["current_level"].mean() if kpi_students else 0, 1)
     overall_pass_rate = round(filtered_activity["passed"].mean() if not filtered_activity.empty else 0, 2)
 
